@@ -634,5 +634,65 @@
     "Namespace": "S2_Common_Festa",
     "Key": "ui_festa_bonus_rival",
     "Value": "beat the AI slop"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_News",
+    "Key": "eventinfo_Extnd37_01_title",
+    "Value": "car"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_information_friendranking_Extnd37",
+    "Value": "top gear people"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_information_friendranking_wins_Extnd37",
+    "Value": "the freinds who WIN"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_information_other_reward_02_Extnd37",
+    "Value": "the participation reward"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_information_other_reward_Extnd37",
+    "Value": "the ACTUALL trophies"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_information_worldranking_Extnd37",
+    "Value": "the ones who grinded"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_information_worldranking_wins_Extnd37",
+    "Value": "the true winners of the tourney"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_point_reward_Extnd37",
+    "Value": "tire pass"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_race_rule_Extnd37",
+    "Value": "F1 rules"
+  },
+  {
+    "Language": "en",
+    "Namespace": "S2_DB_News",
+    "Key": "news_winstreak_max",
+    "Value": "dubs in a row"
   }
 ]
