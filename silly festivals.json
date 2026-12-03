@@ -694,5 +694,35 @@
     "Namespace": "S2_DB_News",
     "Key": "news_winstreak_max",
     "Value": "dubs in a row"
+  },
+  {
+    "Language": "en",
+    "Namespace": "S2_DB_News",
+    "Key": "eventinfo_festa_revival",
+    "Value": "now do it AGAIN"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_name_Extnd10",
+    "Value": "HATSUNE MIKU IS THAT YOU"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_race_rule_Extnd10",
+    "Value": "i can\u0027t see the end of the horizon"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_point_reward_Extnd10",
+    "Value": "TETO HAS STOLEN THIS PASS"
+  },
+  {
+    "Language": "en",
+    "Namespace": "S2_DB_News",
+    "Key": "festa_revival_reward_info",
+    "Value": "dupes is tickets instead."
   }
 ]
