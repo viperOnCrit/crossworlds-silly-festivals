@@ -724,5 +724,11 @@
     "Namespace": "S2_DB_News",
     "Key": "festa_revival_reward_info",
     "Value": "dupes will be sold on the blockchain as NTFs"
+  },
+  {
+    "Language": "en",
+    "Namespace": "Common_Festa",
+    "Key": "ui_festa_point",
+    "Value": "{0} rizz"
   }
 ]
