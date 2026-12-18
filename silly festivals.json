@@ -730,5 +730,47 @@
     "Namespace": "Common_Festa",
     "Key": "ui_festa_point",
     "Value": "{0} rizz"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_information_friendranking_wins_Extnd28",
+    "Value": "the witches group"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_information_other_reward_Extnd28",
+    "Value": "500 halos"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_information_worldranking_wins_Extnd28",
+    "Value": "the secret order"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_point_reward_Extnd28",
+    "Value": "Rodin is gonna hook you up"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_race_rule_Extnd28",
+    "Value": "If you need to learn how to talk to a lady, ask your mum!"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_FestaData",
+    "Key": "festa_total_result_Extnd28",
+    "Value": "SMASHING!"
+  },
+  {
+    "Language": "en",
+    "Namespace": "DB_News",
+    "Key": "eventinfo_Extnd28_01_title",
+    "Value": "MAYONETTA"
   }
 ]
